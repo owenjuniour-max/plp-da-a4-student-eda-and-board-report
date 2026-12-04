@@ -2,7 +2,7 @@
 
 ## Public Dashboard Link
 
-**Looker Studio Report URL:** https://lookerstudio.google.com/reporting/YOUR-PUBLIC-REPORT-ID  
+**Looker Studio Report URL:** https://datastudio.google.com/reporting/a8a92f1a-9fba-42db-a530-9e7419772e8e  
 *(Access setting: "Anyone with the link can view")*
 
 ---
